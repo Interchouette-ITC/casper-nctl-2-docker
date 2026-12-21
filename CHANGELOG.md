@@ -6,10 +6,13 @@ Image tags (`stable`, `2.2`, `dev`, …) are shared by the NCTL and MCP images -
 
 ## Unreleased
 
+## [2.2] - 2026-12-21
+
 ### Changed
 
-- MCP crate `0.3.0`: migrate from mcpkit to **rmcp 3.1.2** (stdio + Streamable HTTP on `/mcp`); refresh Cargo dependencies.
-- Profile / Hub tag `dev`: pin node/client/sidecar to `v2.2.2` / `v5.0.1` / `v2.1.0` (same as `2.2`) until casper-node branch `dev` moves past package version `2.2.0`.
+- MCP crate `0.3.0`: migrate from mcpkit to **rmcp 3.16.0** (stdio + Streamable HTTP on `/mcp`); use `ServerConfig` instead of deprecated `ServerInfo`; refresh Cargo dependencies.
+- Profiles `stable` / `2.2`: bump node pin `v2.2.2` → `v2.2.4` (casper-types `8.0.0`); client stays `v5.0.1`, sidecar stays `v2.1.0`.
+- Profile / Hub tag `dev`: restore live `dev` branches for node, client, and sidecar (casper-node `dev` declares `2.2.4`).
 
 ## [2.2] - 2026-08-02
 
